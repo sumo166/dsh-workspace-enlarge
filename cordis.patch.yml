@@ -1,0 +1,4 @@
+# Registers the dsh-workspace-enlarge client bundle (bundle layer).
+- insert:
+    - id: dsh-workspace-enlarge
+      name: dsh-workspace-enlarge
