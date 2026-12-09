@@ -2,6 +2,10 @@
 
 A DSH Web GUI plugin that enlarges the sidebar workspace list. It adds a toggle button next to **添加工作区 (Add workspace, Ctrl+Alt+O)**; when enabled, the sidebar's top blocks collapse so the workspace tree gets the vertical space instead.
 
+![Before and after: enlarged mode collapses the sidebar's top blocks and gives the space to the workspace list](docs/assets/before-after.png)
+
+<sub>Illustration uses placeholder workspaces, not a real user's sidebar.</sub>
+
 ## What it does
 
 Clicking the toggle ("放大工作区列表") turns on **enlarged mode**, which hides these sidebar blocks by default:
