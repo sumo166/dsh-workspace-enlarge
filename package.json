@@ -1,8 +1,8 @@
 {
   "name": "dsh-workspace-enlarge",
-  "version": "0.0.1",
-  "private": true,
-  "description": "Adds a toggle button next to the workspace '添加工作区' button. When enabled it reclaims the top sidebar nav row so the workspace list becomes taller and shows far more workspaces at once.",
+  "version": "0.1.0",
+  "description": "Enlarges the DSH sidebar workspace list: collapses chosen sidebar blocks so far more workspaces fit on screen, with a settings page to pick what gets hidden.",
+  "license": "MIT",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
@@ -10,6 +10,14 @@
     "./client": "./client.js",
     "./package.json": "./package.json"
   },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "sidebar",
+    "workspace",
+    "web"
+  ],
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
